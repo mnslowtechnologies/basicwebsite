@@ -205,6 +205,8 @@ section { padding: 56px 0; }
 }
 .app-icon.tune { background: linear-gradient(135deg, #4f46e5, #7c78ff); }
 .app-icon.metro { background: linear-gradient(135deg, #14b8a6, #0ea5a5); }
+.app-icon.synth { background: linear-gradient(135deg, #a855f7, #7c3aed); }
+.app-icon.notes { background: linear-gradient(135deg, #f59e0b, #f97316); }
 .app-body { flex: 1; }
 .app-body h3 { margin: 0 0 6px; font-size: 1.25rem; }
 .badge {
