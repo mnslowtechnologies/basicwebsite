@@ -97,6 +97,13 @@ header {
 .nav-links a:hover { background: var(--bg-soft); color: var(--text); text-decoration: none; }
 .nav-links a.active { color: var(--brand); background: var(--bg-soft); }
 
+.logo { flex: 0 0 auto; }
+@media (max-width: 480px) {
+  .brand { font-size: .92rem; line-height: 1.2; }
+  .nav-links { gap: 0; }
+  .nav-links a { padding: 8px 10px; font-size: .88rem; }
+}
+
 /* ---------- Hero ---------- */
 .hero {
   padding: 88px 0 64px;
@@ -209,6 +216,9 @@ section { padding: 56px 0; }
 .app-icon.metro { background: linear-gradient(135deg, #14b8a6, #0ea5a5); }
 .app-icon.synth { background: linear-gradient(135deg, #a855f7, #7c3aed); }
 .app-icon.notes { background: linear-gradient(135deg, #f59e0b, #f97316); }
+.app-icon.audio { background: #0b0d12; }
+/* An odd number of apps: let the last card fill its row */
+.grid-2 > .app-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .app-body { flex: 1; }
 .app-body h3 { margin: 0 0 6px; font-size: 1.25rem; }
 .badge {
